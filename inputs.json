@@ -1,8 +1,8 @@
 {
-  "acpVersion": "2.12.0",
-  "acpCommit": "2a627def45e1d228cdb7fd9a7cd454ac81281e6f",
-  "lockSha256": "3a5a9244e2f18a1c6ded2516de473ed3b7ebe8752d4a6dd6ff77a1e7f8b6c4a2",
+  "acpVersion": "2.14.1",
+  "acpCommit": "56c0e719d02c86999245c9c1a7ebff36a926ad47",
+  "lockSha256": "1c78a29c462d8a7b3865ab41657fffc3742528ec0984ea37b1f7776c823b785e",
   "bunRevision": "1.3.14+0d9b296af",
-  "codexVersion": "0.171.0",
-  "codexCommit": "ccf9be8cc458bd6b8336fe84d68d8893f2691a5e"
+  "codexVersion": "0.177.3",
+  "codexCommit": "58a34cdec07973026e933ce8ee6d436df11d22b9"
 }
